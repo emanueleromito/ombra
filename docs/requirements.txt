@@ -9,4 +9,4 @@ mkdocstrings[python]==1.0.8
 mkdocstrings-python==2.0.11
 # cryptography: lets the macros import ombra.documents and ombra.keyfile, so pages read the blob and
 # key-file format constants (sizes, KDF cost) from the code.
-cryptography==50.0.2
+cryptography==51.0.1
